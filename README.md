@@ -1,41 +1,17 @@
-<div align="center">
+# hey, i'm qri3e
 
-# qri3e
+I’m into game development, web development and programming in general. I'm mainly interested in C++ and Lua.
 
-**Game & Web Development**
+I want to build my own projects and get better at programming along the way.
 
-`C++` · `Lua` · `Software Development`
+### What I'm interested in
 
-</div>
+- Game mechanics and scripting
+- C++ and Lua development
+- Building websites and experimenting with different ideas
 
----
-
-## About me
-
-I'm a developer interested in building original games, web projects and software. My main areas of interest are C++ and Lua, with a focus on understanding how systems work and turning ideas into functional projects.
-
-## Development focus
-
-| Area | Focus |
-| --- | --- |
-| **C++** | Programming, game logic and software fundamentals |
-| **Lua** | Scripting, game systems and interactive mechanics |
-| **Game development** | Gameplay mechanics, systems and prototypes |
-| **Web development** | Websites, interfaces and interactive experiences |
-
-## What I'm building
-
-This profile is the start of my development portfolio. I'll use my GitHub to document my progress and share original projects as they become ready.
-
-- Game and gameplay prototypes
-- C++ and Lua programming projects
-- Web development projects
-- Experiments with code structure and performance
+I’ll be uploading my own projects here as I work on them.
 
 ---
 
-<div align="center">
-
-**qri3e** · [GitHub](https://github.com/QrieCG)
-
-</div>
+`C++` · `Lua` · `Game Dev` · `Web Dev`
