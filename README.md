@@ -1,7 +1,7 @@
-# Hey, ich bin qri3e
+# qri3e
 
-Ich programmiere gerne und beschäftige mich hauptsächlich mit C++ und Lua. Am meisten interessieren mich dabei die Entwicklung von Spielen und Webseiten.
+I'm a game and web developer.
 
-Hier gibt's aktuell noch nicht viel zu sehen, aber nach und nach werden hier meine eigenen Projekte landen.
+I mainly work with C++ and Lua.
 
-`C++` · `Lua` · `Game Dev` · `Web Dev`
+I build my own projects.
