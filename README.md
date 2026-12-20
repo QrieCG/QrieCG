@@ -1,16 +1,16 @@
-# hey, i'm qri3e
+# Hey, ich bin qri3e
 
-I’m into game development, web development and programming in general. I'm mainly interested in C++ and Lua.
+Ich interessiere mich für die Entwicklung von Spielen, Webseiten und fürs Programmieren allgemein. Dabei beschäftige ich mich hauptsächlich mit C++ und Lua.
 
-I want to build my own projects and get better at programming along the way.
+Ich möchte eigene Projekte umsetzen und mich dabei als Entwickler weiterentwickeln.
 
-### What I'm interested in
+### Womit ich mich beschäftige
 
-- Game mechanics and scripting
-- C++ and Lua development
-- Building websites and experimenting with different ideas
+- Spielmechaniken und Scripting
+- Programmieren mit C++ und Lua
+- Entwicklung von Webseiten und Umsetzung eigener Ideen
 
-I’ll be uploading my own projects here as I work on them.
+Hier werde ich nach und nach meine eigenen Projekte hochladen.
 
 ---
 
